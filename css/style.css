@@ -1,1 +1,13 @@
-/* Egen custom CSS här */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#canvas {
+    border: 2px solid black;
+}
+
+body {
+    overflow: hidden;
+}
