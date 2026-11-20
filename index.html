@@ -12,6 +12,50 @@
 </head>
 <body>
     <canvas id="canvas"></canvas>
+    <canvas id="render"></canvas>
+
+    <div class="d-flex col-md-6 col-12 fixed-bottom">
+        <ul id="tools" class="pagination">
+            <li class="page-item active">
+                <button id="btn-brush" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbrush">🖌️</button>
+            </li>
+            <li class="page-item">
+                <button id="btn-erase" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Eraser">🪌</button>
+            </li>
+            <li class="page-item">
+                <button id="btn-shape" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Shape">🔼</button>
+            </li>
+            <li class="page-item">
+                <button id="btn-fill" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbucket">🪣</button>
+            </li>
+        </ul>
+
+        <input id="scolor" class="form-control" type="color">
+        <input id="fcolor" class="form-control" type="color">
+        <input id="size" class="form-control" type="number" min="0" value="10">
+
+        <div class="dropup">
+            <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">shape</button>
+            <ul class="dropdown-menu">
+                <li><button id="btn-rect" class="dropdown-item">⏹️ Rectangle</button></li>
+                <li><button id="btn-roundrect" class="dropdown-item">⏹️ Round rectangle</button></li>
+                <li><button id="btn-triangle" class="dropdown-item">🔼 Triangle</button></li>
+                <li><button id="btn-circle" class="dropdown-item">⏺️ Circle</button></li>
+                <li><button id="btn-line" class="dropdown-item">〰️ Line</button></li>
+            </ul>
+        </div>
+
+        <div class="dropup">
+            <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">style</button>
+            <ul class="dropdown-menu">
+                <li><button id="style-stroke" class="dropdown-item">🔲 Stroke</button></li>
+                <li><button id="style-fill" class="dropdown-item">⬛ Fill</button></li>
+            </ul>
+        </div>
+
+        <button id="btn-save" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top" title="Save">💾</button>
+    </div>
+
     <script src="js/script.js"></script>
 </body>
 </html>

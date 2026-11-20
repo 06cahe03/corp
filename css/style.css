@@ -4,8 +4,11 @@
     box-sizing: border-box;
 }
 
-#canvas {
-    border: 2px solid black;
+#render {
+    z-index: -999;
+    position: absolute;
+    top: 0px;
+    left: 0px;
 }
 
 body {
