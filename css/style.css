@@ -14,3 +14,9 @@
 body {
     overflow: hidden;
 }
+
+@media print {
+    .controls {
+        display: none !important;
+    }
+}

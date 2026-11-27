@@ -14,24 +14,29 @@
     <canvas id="canvas"></canvas>
     <canvas id="render"></canvas>
 
-    <div class="d-flex col-md-6 col-12 fixed-bottom">
+    <div class="controls d-flex col-md-6 col-12 fixed-bottom">
         <ul id="tools" class="pagination">
-            <li class="page-item active">
-                <button id="btn-brush" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbrush">🖌️</button>
+            <li class="page-item active" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbrush">
+                <button id="btn-brush" class="page-link">🖌️</button>
             </li>
-            <li class="page-item">
-                <button id="btn-erase" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Eraser">🪌</button>
+            <li class="page-item" data-bs-toggle="tooltip" data-bs-placement="top" title="Eraser">
+                <button id="btn-erase" class="page-link">🪌</button>
             </li>
-            <li class="page-item">
-                <button id="btn-shape" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Shape">🔼</button>
+            <li class="page-item" data-bs-toggle="tooltip" data-bs-placement="top" title="Shape">
+                <button id="btn-shape" class="page-link">🔼</button>
             </li>
-            <li class="page-item">
-                <button id="btn-fill" class="page-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbucket">🪣</button>
+            <li class="page-item" data-bs-toggle="tooltip" data-bs-placement="top" title="Paintbucket">
+                <button id="btn-fill" class="page-link">🪣</button>
+            </li>
+            <li class="page-item" data-bs-toggle="tooltip" data-bs-placement="top" title="Stats">
+                <button class="page-link" data-bs-toggle="modal" data-bs-target="#statsModal">📈</button>
+            </li>
+            <li class="page-item" data-bs-toggle="tooltip" data-bs-placement="top" title="Save">
+                <button id="btn-save" class="page-link">💾</button>
             </li>
         </ul>
 
-        <input id="scolor" class="form-control" type="color">
-        <input id="fcolor" class="form-control" type="color">
+        <input id="color" class="form-control" type="color">
         <input id="size" class="form-control" type="number" min="0" value="10">
 
         <div class="dropup">
@@ -52,8 +57,20 @@
                 <li><button id="style-fill" class="dropdown-item">⬛ Fill</button></li>
             </ul>
         </div>
+    </div>
 
-        <button id="btn-save" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top" title="Save">💾</button>
+    <div class="modal" id="statsModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Statistics</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <canvas id="statsChart"></canvas>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script src="js/script.js"></script>
